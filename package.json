@@ -2,7 +2,8 @@
   "name": "mood-check",
   "private": true,
   "workspaces": [
-    "web"
+    "web",
+    "infra"
   ],
   "scripts": {
     "test": "npm test --workspaces --if-present",
