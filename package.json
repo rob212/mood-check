@@ -6,7 +6,7 @@
     "infra"
   ],
   "scripts": {
-    "test": "npm test --workspaces --if-present",
+    "test": "npm run build -w web && npm test --workspaces --if-present",
     "build": "npm run build --workspaces --if-present",
     "sast": "semgrep scan --config p/default --metrics=off --error .",
     "lint": "npm run lint --workspaces --if-present",
